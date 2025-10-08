@@ -1,0 +1,7 @@
+# prebuild
+
+npx expo prebuild --no-install --platform android
+
+# build
+
+eas build --platform android --profile production
